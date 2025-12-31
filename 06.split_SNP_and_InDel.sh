@@ -1,0 +1,2 @@
+vcftools --remove-indels --recode --recode-INFO-all --gzvcf all.clean.vcf.gz --stdout |gzip - >all.clean.snp.vcf.gz
+vcftools --keep-only-indels  --recode --recode-INFO-all --gzvcf all.clean.vcf.gz --stdout |gzip - >all.clean.indel.vcf.gz
